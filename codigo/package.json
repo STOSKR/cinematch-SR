@@ -1,0 +1,19 @@
+{
+  "name": "master-ia-sr",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace apps/web",
+    "build": "npm run build --workspace apps/web",
+    "lint": "npm run lint --workspace apps/web"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.10.2",
+    "@supabase/supabase-js": "^2.105.0"
+  },
+  "optionalDependencies": {
+    "@next/swc-win32-x64-msvc": "^16.2.4"
+  }
+}
